@@ -1,0 +1,61 @@
+SHINYHUNT
+
+Uso no Windows
+Abra ShinyHunt.exe. O executável inclui o Tesseract e o idioma inglês.
+Selecione o Pokémon, a janela ou monitor e um TXT. Clique em Iniciar caça.
+Para OBS, use uma janela de projeção do OBS que mostre o jogo.
+Use Abrir TXT para preservar um total existente. Criar TXT sugere o nome do Pokémon.
+É possível compartilhar um TXT entre caças na mesma instância.
+
+Leitura
+O programa procura o nome completo em todas as linhas do texto visível.
+Variações de contraste e escala são tentadas. O nome sozinho é suficiente.
+Em um layout conhecido do DeSmuME, a leitura do painel de batalha tem prioridade.
+Há filtros para mensagens explícitas de ataque e treinador quando são legíveis.
+A trava evita repetir uma aparição até o nome desaparecer por três leituras.
+Menus, chat, nomes iguais em regiões diferentes e OCR incorreto ainda podem causar
+falsos positivos ou perdas. Não há identificação visual garantida de dono ou shiny.
+Uma aparição muito breve pode escapar. Confira o total durante o uso.
+
+Fontes e plataformas
+Funciona com imagens visíveis de emuladores, projeções e monitores, sem controlar
+o jogo. Consoles físicos precisam de uma captura exibida no computador.
+No Windows, janelas encobertas podem retornar imagem preta ou antiga.
+No macOS, instale Tesseract e as dependências de requirements.txt, conceda a
+permissão de gravação de tela ao terminal ou aplicativo e execute iniciar.py.
+Para listar janelas, instale o pacote Quartz incluído nos requisitos.
+No Linux X11, instale Tesseract, tkinter, wmctrl e xwininfo. Em Wayland, a
+captura depende do compositor e pode exigir uma fonte de monitor compatível.
+O executável distribuído é para Windows. Outros sistemas exigem execução
+local do código ou compilação no próprio sistema.
+
+Idiomas
+O OCR usa eng por padrão. Para outros idiomas instalados no Tesseract, defina
+SHINYHUNT_OCR_LANG, por exemplo jpn ou eng+por, antes de iniciar pelo terminal.
+O executável traz apenas eng. Para outros idiomas, execute pelo código com
+o Tesseract instalado e os dados de idioma correspondentes.
+
+Controles
+Pausar congela a caça e o tempo. Retomar continua. Alterar janela troca a
+fonte na própria tela. Parar encerra a caça na lista. Remover mantém o TXT.
+Zerar pede confirmação e pode zerar também o tempo da caça selecionada.
+Ao fechar normalmente, a lista não encerrada é salva e volta pausada.
+Escolha a fonte e retome cada caça para continuar.
+
+Desenvolvimento
+Instale Python 3.11 ou 3.12, Tesseract e execute
+  python -m pip install -r requirements.txt
+  python iniciar.py
+Testes unitários
+  python testes.py
+Para incluir OCR real, defina SHINY_OCR_TESTS=1 antes do teste.
+No Windows, com PyInstaller instalado e TESSERACT_HOME apontando para o
+diretório do Tesseract, execute
+  python -m PyInstaller ShinyHunt.spec
+O teste do executável pode ser executado com
+  ShinyHunt.exe --self-test caminho-do-resultado.json
+
+Privacidade
+As imagens são processadas localmente e não são salvas pelo OCR. A lista de
+espécies pode ser consultada na PokéAPI e armazenada localmente. Os TXT só
+contêm números. As preferências ficam junto ao executável ou código.

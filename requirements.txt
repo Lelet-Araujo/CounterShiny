@@ -1,0 +1,7 @@
+mss>=10,<11
+numpy>=1.26,<3
+opencv-python>=4.9,<5
+Pillow>=10,<13
+pytesseract>=0.3.10,<0.4
+pywin32>=306; sys_platform == "win32"
+pyobjc-framework-Quartz>=10; sys_platform == "darwin"

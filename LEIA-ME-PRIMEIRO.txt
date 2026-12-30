@@ -1,0 +1,2 @@
+Abra ShinyHunt.exe no Windows. Selecione o Pokémon, a fonte e o TXT.
+Clique em Iniciar caça. Para opções e limitações, consulte LEIA-ME.txt.
