@@ -1,5 +1,7 @@
 # CounterShiny
 
+**Direitos autorais** · Consulte [DIREITOS-AUTORAIS.md](./DIREITOS-AUTORAIS.md) para os termos sobre o código original.
+
 > **Projeto piloto em desenvolvimento**
 >
 > Versão experimental para testes. O reconhecimento pode falhar ou contar incorretamente. Os resultados ainda precisam de validação em partidas reais.
