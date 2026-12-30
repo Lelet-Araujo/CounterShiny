@@ -45,6 +45,6 @@ O resultado fica em dist/ShinyHunt.exe. O executável não é incluído neste re
 
 Consulte LEIA-ME.txt para instruções completas. OCR pode perder aparições rápidas ou reconhecer texto de menus e chats. Consoles físicos exigem uma fonte de captura visível no computador. As imagens são processadas localmente.
 
-## Piloto visual com YOLO
+## Projeto visual separado
 
-A pasta [piloto-yolo](./piloto-yolo/README.md) contém o detector experimental das Pokédex regionais de Kanto e Johto de FireRed e SoulSilver. O contador por texto permanece disponível neste projeto. Consulte o manual do piloto para instalar e usar.
+O detector visual esta no repositorio [CounterShiny-Yolo](https://github.com/Lelet-Araujo/CounterShiny-Yolo).
