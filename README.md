@@ -1,5 +1,9 @@
 # CounterShiny
 
+> **Projeto piloto em desenvolvimento**
+>
+> Versão experimental para testes. O reconhecimento pode falhar ou contar incorretamente. Os resultados ainda precisam de validação em partidas reais.
+
 Contador de shiny hunts com OCR local para janelas e monitores. O projeto é a versão Windows do ShinyHunt.
 
 ## Recursos
